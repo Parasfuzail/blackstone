@@ -1,0 +1,2 @@
+[08-Jul-2025 07:35:37 UTC] PHP Fatal error:  Trait "Laravel\Sanctum\HasApiTokens" not found in /home/manishparastechn/public_html/blackstone/app/Models/User.php on line 11
+[08-Jul-2025 07:37:43 UTC] PHP Fatal error:  Trait "Laravel\Sanctum\HasApiTokens" not found in /home/manishparastechn/public_html/blackstone/app/Models/User.php on line 11
